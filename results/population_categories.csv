@@ -1,0 +1,5 @@
+category,Pathogenic,Benign,VUS,total,% Pathogenic,% Benign,% VUS
+Seen in both SAS and NFE,19,188,82,289,6.6,65.1,28.4
+SAS only,15,140,288,443,3.4,31.6,65.0
+NFE only,150,397,1285,1832,8.2,21.7,70.1
+Not seen in SAS or NFE,748,961,7932,9641,7.8,10.0,82.3

@@ -1,0 +1,4 @@
+subset,n,pathogenic,benign,Variant-level model,ESM-2 score alone,REVEL
+"Was VUS in 2022, reclassified since (all)",317,118,199,0.859 (0.812 to 0.916),0.853 (0.789 to 0.927),0.904 (0.852 to 0.944)
+"Was VUS in 2022, reclassified since (high confidence)",144,98,46,0.845 (0.770 to 0.923),0.839 (0.751 to 0.928),0.875 (0.813 to 0.929)
+All other labelled variants,2298,811,1487,0.909 (0.882 to 0.936),0.902 (0.874 to 0.928),0.914 (0.885 to 0.938)

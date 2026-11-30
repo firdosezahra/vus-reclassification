@@ -1,0 +1,7 @@
+model,n,AUROC,AUPRC,AUROC fold SD
+1. amino acid only,2615,0.894,0.808,0.012
+2. amino acid + ESM-2,2615,0.949,0.928,0.012
+3. amino acid + frequency,2615,0.916,0.848,0.019
+4. amino acid + frequency + ESM-2,2615,0.96,0.944,0.01
+REVEL (existing tool),2615,0.913,0.875,
+ESM-2 score alone (-LLR),2615,0.896,0.872,

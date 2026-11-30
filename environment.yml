@@ -1,0 +1,13 @@
+name: vus-project
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn
+  - xgboost
+  - shap
+  - matplotlib
+  - pip

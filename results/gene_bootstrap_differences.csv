@@ -1,0 +1,16 @@
+gene,comparison,AUROC difference,95% CI,clear (CI excludes 0),pathogenic,benign
+BRCA1,ESM-2 alone vs REVEL,0.001,-0.039 to +0.044,no,227,456
+BRCA1,Variant-level model vs REVEL,0.007,-0.022 to +0.042,no,227,456
+BRCA1,Variant-level model vs ESM-2 alone,0.006,-0.008 to +0.020,no,227,456
+BRCA2,ESM-2 alone vs REVEL,0.0,-0.044 to +0.031,no,122,729
+BRCA2,Variant-level model vs REVEL,0.02,-0.016 to +0.061,no,122,729
+BRCA2,Variant-level model vs ESM-2 alone,0.02,-0.012 to +0.064,no,122,729
+MLH1,ESM-2 alone vs REVEL,0.111,+0.029 to +0.202,yes,194,39
+MLH1,Variant-level model vs REVEL,0.118,+0.050 to +0.198,yes,194,39
+MLH1,Variant-level model vs ESM-2 alone,0.006,-0.020 to +0.036,no,194,39
+MSH2,ESM-2 alone vs REVEL,0.013,-0.032 to +0.057,no,149,304
+MSH2,Variant-level model vs REVEL,0.007,-0.044 to +0.055,no,149,304
+MSH2,Variant-level model vs ESM-2 alone,-0.006,-0.021 to +0.006,no,149,304
+TP53,ESM-2 alone vs REVEL,-0.125,-0.197 to -0.085,yes,237,158
+TP53,Variant-level model vs REVEL,-0.134,-0.212 to -0.085,yes,237,158
+TP53,Variant-level model vs ESM-2 alone,-0.008,-0.038 to +0.019,no,237,158

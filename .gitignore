@@ -1,0 +1,24 @@
+# raw and processed data (too large for GitHub, regenerate with the pipeline)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# large regenerable tables
+results/all_missense.csv
+results/training_set.csv
+results/vus.csv
+results_2022/
+
+# misc
+colab_upload/
+*.gz
+*.avinput
+*.log
+__pycache__/
+.ipynb_checkpoints/
+
+# outdated outputs from the first model version (with gene identity features)
+results/vus_scored.csv
+results/figures/roc_per_gene.png
+results/figures/roc_pr_pooled.png
